@@ -238,6 +238,7 @@ struct dispatch {
   { "windowclose", cmd_windowclose, },
   { "windowquit", cmd_windowquit, },
   { "windowmap", cmd_windowmap, },
+  { "windowmaximize", cmd_windowmaximize, },
   { "windowminimize", cmd_windowminimize, },
   { "windowmove", cmd_windowmove, },
   { "windowraise", cmd_windowraise, },

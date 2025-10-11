@@ -8,6 +8,7 @@
 #define __USE_XOPEN
 #endif /* __USE_XOPEN */
 
+#include <stdbool.h>
 #include <sys/types.h>
 #include <X11/Xlib.h>
 #include <X11/X.h>
@@ -625,6 +626,15 @@ int xdo_minimize_window(const xdo_t *xdo, Window wid);
 #define _NET_WM_STATE_REMOVE        0    /* remove/unset property */
 #define _NET_WM_STATE_ADD           1    /* add/set property */
 #define _NET_WM_STATE_TOGGLE        2    /* toggle property  */
+
+/**
+ * Maximize a window.
+ * @param window the window
+ * @param action one of _NET_WM_STATE_{ADD,REMOVE,TOGGLE}
+ * @param x maximize horizontally
+ * @param y maximize vertically
+ */
+int xdo_maximize_window(xdo_t *xdo, Window window, unsigned long action, bool x, bool y);
 
 /**
  * Get window classname
